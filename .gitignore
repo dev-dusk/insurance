@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# 本地环境变量与密钥：绝不提交（含 API Key / 数据库口令）
+.env
+.env.*
+!.env.example
